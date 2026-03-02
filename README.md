@@ -3,7 +3,7 @@
 🎮 Pokémon Sinnoh Adventure
 ===========================
 
-A dynamic, CLI-based RPG built in Python that recreates the journey from Twinleaf Town to the Hall of Fame. This project demonstrates clean state management, dictionary-based data modeling, and interactive user experiences.
+A dynamic, CLI-based RPG built in Python that recreates the journey from Twinleaf Town to the Hall of Fame. This project (by my game project partner and me) demonstrates clean state management, dictionary-based data modeling, and interactive user experiences.
 
 🚀 Key Features
 ---------------
